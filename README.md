@@ -5,6 +5,12 @@ Ham Radio Utility for monitoring and controlling Icom CI-V and Elecraft CAT radi
 Author: LX1WJ
 
 ---
+## About this project
+
+A hobby project by a radio amateur, for radio amateurs – open source and non-commercial. There is no support, no warranty and no after-sales service.
+
+If you have a question, you are welcome to write to me. I answer as a fellow ham, when I can – not as a service.
+
 ## ⚠️ Disclaimer / Safety Notice
 This project is provided **for experimental and educational use only**, **AS IS**, without any warranty.
 - The device is **not a certified measuring instrument**.
